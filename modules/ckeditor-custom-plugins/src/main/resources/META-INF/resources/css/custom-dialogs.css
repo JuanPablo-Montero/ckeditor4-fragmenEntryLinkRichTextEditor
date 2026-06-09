@@ -1,0 +1,34 @@
+/* Fallback (kept for rollback):
+.cke_dialog {
+	min-width: 500px !important;
+}
+.cke_dialog_body {
+	min-width: 500px !important;
+}
+.cke_dialog_contents,
+.cke_dialog_contents_body {
+	min-width: 500px !important;
+}
+.cke_dialog_contents_body textarea {
+	min-width: 100% !important;
+	box-sizing: border-box !important;
+}
+*/
+
+.cke_dialog:has(.custom-plugin-alloy) {
+	min-width: 750px;
+}
+
+.cke_dialog:has(.custom-plugin-alloy) .cke_dialog_body {
+	min-width: 750px;
+}
+
+.cke_dialog:has(.custom-plugin-alloy) .cke_dialog_contents,
+.cke_dialog:has(.custom-plugin-alloy) .cke_dialog_contents_body {
+	min-width: 750px;
+}
+
+.cke_dialog:has(.custom-plugin-alloy) .cke_dialog_contents_body textarea {
+	min-width: 100%;
+	box-sizing: border-box;
+}

@@ -1,0 +1,4 @@
+Bundle-Name: ckeditor-custom-plugins
+Bundle-SymbolicName: ckeditor.custom.plugins
+Bundle-Version: 1.0.0
+Web-ContextPath: /ckeditor-custom-plugins
